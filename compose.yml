@@ -4,7 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
-        KODI_VERSION: 21.2-Omega
+        KODI_VERSION: 21.3-Omega
     image: yrzr/kodi-gbm:rk35xx
     container_name: kodi-gbm
     deploy:
