@@ -148,6 +148,7 @@ LABEL maintainer="Christopher L.D. SHEN <shenleidi@gmail.com>"
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
+	    ca-certificates \
         fish \
         libdrm2 \
         liblzo2-2 \
